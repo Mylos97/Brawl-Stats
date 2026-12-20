@@ -25,5 +25,11 @@ export const brawlersWithBuffies = new Set([
   "AMBER",
   "GUS",
   "CHUCK",
-  "SHADE"
+  "SHADE",
+  "MANDY",
+  "CHESTER",
+  "BERRY",
+  "MR. P",
+  "LOU",
+  "GALE"
 ]);
