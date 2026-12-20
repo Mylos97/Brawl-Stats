@@ -45,7 +45,7 @@ function displayPlayerData(playerData, battleStats) {
 
     playerHeaderName.textContent = `${playerData.name || "Unknown"}`;
 
-    const allBrawlersLength = 108;
+    const allBrawlersLength = 111;
     const brawlers = Array.isArray(playerData.brawlers) ? [...playerData.brawlers] : [];
     const averageTrophies = brawlers.length > 0 ? Math.round(brawlers.reduce((sum, b) => sum + (Number(b.trophies) || 0), 0) / brawlers.length) : 0;
     const soloVictories = Number(playerData["soloVictories"]) || 0;
